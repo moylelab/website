@@ -299,3 +299,9 @@ width: 100%;
   font-size: 1.0rem;
   overflow-wrap: anywhere;
 }
+
+.center-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
